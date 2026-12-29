@@ -41,10 +41,10 @@
     <rect x="44" y="204" width="1112" height="14" rx="7" fill="#e6eef6"/>
     <g clip-path="url(#bar-clip)">
       <rect x="44.0" y="204" width="373.7" height="14" fill="#c9bb4b"/>
-      <rect x="417.7" y="204" width="277.0" height="14" fill="#e34c26"/>
+      <rect x="417.7" y="204" width="276.9" height="14" fill="#e34c26"/>
       <rect x="694.6" y="204" width="214.5" height="14" fill="#555555"/>
-      <rect x="909.2" y="204" width="112.5" height="14" fill="#355570"/>
-      <rect x="1021.7" y="204" width="69.4" height="14" fill="#3572a5"/>
+      <rect x="909.1" y="204" width="112.5" height="14" fill="#355570"/>
+      <rect x="1021.7" y="204" width="69.5" height="14" fill="#3572a5"/>
       <rect x="1091.1" y="204" width="27.0" height="14" fill="#f34b7d"/>
       <rect x="1118.2" y="204" width="37.8" height="14" fill="#8290a1"/>
     </g>
